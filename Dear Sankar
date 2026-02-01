@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Sankar 💖</title>
+
+<style>
+body {
+  text-align: center;
+  background: linear-gradient(to bottom, #ffb6c1, #ffe4e1);
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+h1, h2, h3 {
+  color: #8b0033;
+}
+
+button {
+  font-size: 22px;
+  padding: 12px 30px;
+  margin: 20px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.yes {
+  background-color: #ff4d88;
+  color: white;
+}
+
+.no {
+  background-color: #aaa;
+  color: white;
+}
+
+#result img {
+  width: 280px;
+  margin-top: 25px;
+  border-radius: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>✨ My days are brighter because of you ✨</h2>
+<h3>My heart feels home with you…</h3>
+
+<h1>Dear Sankar ❤️</h1>
+
+<h2>Will you be mine forever? 💕</h2>
+
+<button class="yes" onclick="yesClick()">❤️ YES</button>
+<button class="no" onclick="noClick()">💔 NO</button>
+
+<div id="result"></div>
+
+<script>
+
+function yesClick() {
+  document.getElementById("result").innerHTML = `
+    <img src="https://media.giphy.com/media/26FLdmIp6wJr91JAI/giphy.gif">
+    <h2>I knew you’d say YES "I LOVE YOU" 💖😍</h2>
+  `;
+}
+
+function noClick() {
+  document.getElementById("result").innerHTML = `
+    <h2>My heart is still waiting for your YES 😢💔</h2>
+  `;
+}
+
+</script>
+
+</body>
+</html>
